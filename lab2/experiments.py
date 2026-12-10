@@ -110,6 +110,7 @@ def run():
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
 
+    os.makedirs(FIGURES, exist_ok=True)
     header = ['function', 'method', 'eps', 'budget', 'iterations', 'Nf',
               'length', 'x', 'Ex', 'Ef', 'stop', 'theoretical_nodes']
     histories = {}

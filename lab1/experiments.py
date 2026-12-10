@@ -31,6 +31,7 @@ def run():
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
 
+    os.makedirs(os.path.join(FOLDER, 'figures'), exist_ok=True)
     print('Начинаю эксперименты первой лабораторной')
     checks = [(2, 7, 4), (2, 7, 3), (3, 11, 1), (0, 7, 0), (0, 7, 1)]
     rows = []
