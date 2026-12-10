@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+cmake-build-*/
+lab1/*.csv
+lab2/*.csv
+lab1/figures/
+lab2/figures/
+lab2/*.json
+lab2/*.log
